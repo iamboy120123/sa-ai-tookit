@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="th">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SA Toolkit · Project workspace</title>
+<link rel="stylesheet" href="style.css">
+<header><b><i>SA</i> Toolkit</b><span>Project workspace</span></header>
+<main>
+<section id="portfolio">
+<div class="hero"><div><small>Project workspace</small><h1>โครงการทั้งหมด</h1></div><button id="addProject">+ เพิ่มโครงการ</button></div>
+<form id="createProject" hidden><label>ชื่อโครงการ<input name="title" required></label><label>ประเภทงาน<select name="category"><option>Migration</option><option>Transformation</option><option>New Application</option></select></label><button>สร้างโครงการ</button> <button type="button" class="secondary" id="cancelCreate">ยกเลิก</button></form>
+<div class="project-table"><table><thead><tr><th>Project</th><th>Status</th><th>ผู้รับช่วงต่อ</th></tr></thead><tbody id="projectRows"></tbody></table></div>
+</section>
+<div id="detail" hidden>
+<a href="#" class="crumb">← โครงการทั้งหมด</a>
+<section class="hero"><div><small id="kind"></small><h1 id="heading"></h1></div><span id="status" role="status"></span></section>
+<section class="pending"><small>งานค้างปัจจุบัน</small><h2 id="pendingTitle"></h2><p id="pendingTask"></p><strong id="pendingOwner"></strong> <button class="secondary" id="jump">ไปที่งานค้าง ↓</button></section>
+<div class="layout">
+<aside><h2>Workflow</h2><ol id="steps"></ol></aside>
+<article><form id="scope">
+<div class="section-head"><small>STEP 01</small><h2>กำหนดขอบเขตงาน <em>Scope</em></h2></div>
+<fieldset id="fields">
+<div class="pair"><label>ชื่อโครงการ<input name="project" required></label><label>ประเภทงาน<select name="type"><option>Migration</option><option>Transformation</option><option>New Application</option></select></label></div>
+<label>เป้าหมายและผลสำเร็จที่คาดหวัง<textarea name="objective" required></textarea></label>
+<div class="pair"><label>งานในขอบเขต<textarea name="included" required></textarea></label><label>งานนอกขอบเขต<textarea name="excluded" required></textarea></label></div>
+<label>ผู้ใช้และผู้ตัดสินใจ<input name="people" required></label>
+<label>ข้อมูลที่ต้องขอ<textarea name="needed" required></textarea></label>
+<label>ผู้ตรวจ Scope <input name="reviewer" required placeholder="ชื่อ Business Owner ผู้ยืนยันขอบเขต"></label>
+<label id="upload">แนบหลักฐาน <input type="file" id="file" multiple><small>รวมไม่เกิน 2 MB ต่อโครงการ</small></label>
+</fieldset>
+<ul id="files"></ul>
+<p class="criteria"><strong>เกณฑ์ผ่าน</strong> SA และ Business Owner ยืนยันเป้าหมาย ขอบเขต และเจ้าของการตัดสินใจ</p>
+<div id="feedback"></div>
+<div id="draftActions"><button type="submit">ส่ง Scope ให้ตรวจ →</button></div>
+</form>
+<section id="review" hidden><h3 id="reviewTitle"></h3><label>ความเห็นผู้ตรวจ<textarea id="reason" placeholder="ระบุสิ่งที่ต้องแก้เมื่อส่งกลับ"></textarea></label><button id="approve">ยืนยันผ่าน Scope</button> <button class="secondary" id="back">ส่งกลับให้แก้</button></section>
+<section id="next" hidden><small>STEP 02</small><h2>วิเคราะห์ระบบเดิม · As-Is</h2><p>SA และ Dev ใช้ Scope ที่ผ่านแล้วร่วมกับ Job export และตัวอย่างข้อมูล เพื่อระบุเส้นทาง Valid / Reject และหลักฐานของแต่ละกฎ</p><a href="../templates/as-is.md" download>ดาวน์โหลดแบบฟอร์ม As-Is ↓</a></section>
+<section><h3>ประวัติการตรวจ</h3><ul id="history"></ul></section>
+</article></div></div><footer>SA-AI-Toolkit　·　ต้นแบบสำหรับทดลองในเบราว์เซอร์นี้</footer></main>
+<script src="portal.js"></script></html>
