@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # SA Toolkit Workflow
 
 เริ่มจาก [Workflow หลัก](workflow/sa-workflow.md) เพื่อดูขั้นตอน ผู้ตรวจ เกณฑ์ผ่าน และกรณีที่ต้องย้อนขั้น
@@ -19,3 +20,6 @@
 3. ใช้ [คำสั่ง Agent](agent/agent-instructions.md) ร่วมกับหลักฐานของโครงการ และส่งผลให้ผู้รับผิดชอบตรวจตาม Workflow
 
 ดู [ตัวอย่าง DataStage → ODI](examples/datastage-to-odi.md) สำหรับการเชื่อมกฎธุรกิจกับข้อกำหนดและกรณีทดสอบ
+=======
+# sa-ai-tookit
+>>>>>>> 7541c5cf8ac1665a1957103e1a5cc36ce21bb4b8
